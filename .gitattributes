@@ -1,0 +1,2 @@
+*.parquet filter=lfs diff=lfs merge=lfs -text
+202401-citibike-tripdata.csv filter=lfs diff=lfs merge=lfs -text

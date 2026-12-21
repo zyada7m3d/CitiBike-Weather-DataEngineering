@@ -1,0 +1,10 @@
+stage,rows
+Citi Bike Source,1888085
+Citi Bike Bronze,1888085
+Citi Bike Silver valid,1881977
+Citi Bike quarantine,6108
+Weather Source,768
+Weather Bronze,768
+Weather Silver valid,768
+Weather quarantine,0
+Gold enriched Fact,1881977

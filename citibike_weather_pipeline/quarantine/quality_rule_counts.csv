@@ -1,0 +1,12 @@
+source,rule,failed_rows
+citibike,ride_id_not_null,0
+citibike,ride_id_unique,0
+citibike,timestamps_not_null,0
+citibike,positive_duration,0
+citibike,start_station_id_not_null,1160
+citibike,end_station_id_not_null,5505
+weather,time_not_null,0
+weather,temperature_numeric,0
+weather,precipitation_numeric,0
+weather,wind_numeric,0
+weather,weather_time_unique,0
